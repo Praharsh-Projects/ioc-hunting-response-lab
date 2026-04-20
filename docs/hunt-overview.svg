@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700">
+  <rect width="1180" height="700" fill="#111827"/>
+  <rect x="24" y="24" width="1132" height="652" rx="18" fill="#0f172a" stroke="#334155"/>
+  <text x="56" y="72" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="30">IOC Hunting &amp; Response Lab</text>
+  <text x="56" y="104" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="18">Feed ingestion, telemetry matching, severity scoring, and containment guidance.</text>
+  <rect x="56" y="140" width="250" height="110" rx="12" fill="#1e293b"/>
+  <rect x="340" y="140" width="250" height="110" rx="12" fill="#1e293b"/>
+  <rect x="624" y="140" width="250" height="110" rx="12" fill="#1e293b"/>
+  <rect x="908" y="140" width="190" height="110" rx="12" fill="#1e293b"/>
+  <text x="82" y="186" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="22">IOC Feed</text>
+  <text x="366" y="186" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="22">Telemetry Logs</text>
+  <text x="650" y="186" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="22">Correlation Engine</text>
+  <text x="934" y="186" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="22">Report</text>
+  <path d="M306 195 L340 195" stroke="#64748b" stroke-width="5"/>
+  <path d="M590 195 L624 195" stroke="#64748b" stroke-width="5"/>
+  <path d="M874 195 L908 195" stroke="#64748b" stroke-width="5"/>
+  <rect x="56" y="300" width="1042" height="320" rx="12" fill="#020617" stroke="#334155"/>
+  <text x="82" y="342" fill="#f8fafc" font-family="Menlo, Monaco, monospace" font-size="18">Summary</text>
+  <text x="82" y="384" fill="#86efac" font-family="Menlo, Monaco, monospace" font-size="18">Total findings: 4</text>
+  <text x="82" y="414" fill="#f59e0b" font-family="Menlo, Monaco, monospace" font-size="18">High severity: 3</text>
+  <text x="82" y="454" fill="#cbd5e1" font-family="Menlo, Monaco, monospace" font-size="16">NET-001 -> IOC-IP-001</text>
+  <text x="82" y="484" fill="#cbd5e1" font-family="Menlo, Monaco, monospace" font-size="16">ENDPOINT-001 -> IOC-DOM-001</text>
+  <text x="82" y="514" fill="#cbd5e1" font-family="Menlo, Monaco, monospace" font-size="16">ENDPOINT-001 -> IOC-HASH-001</text>
+  <text x="82" y="544" fill="#cbd5e1" font-family="Menlo, Monaco, monospace" font-size="16">AUTH-001 -> IOC-USER-001</text>
+</svg>
+

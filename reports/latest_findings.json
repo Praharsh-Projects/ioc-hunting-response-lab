@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "AUTH-001",
+    "event_type": "authentication",
+    "ioc_id": "IOC-USER-001",
+    "ioc_type": "username",
+    "ioc_value": "svc-backup",
+    "source": "Internal watchlist",
+    "asset": "domain-controller-02",
+    "message": "Privileged service account authenticated outside its normal schedule.",
+    "severity": "medium",
+    "containment_recommendation": "Review account activity, reset credentials if misuse is confirmed, and enforce MFA checks."
+  },
+  {
+    "event_id": "ENDPOINT-001",
+    "event_type": "endpoint",
+    "ioc_id": "IOC-DOM-001",
+    "ioc_type": "domain",
+    "ioc_value": "malicious-update.example",
+    "source": "Open-source intel",
+    "asset": "workstation-14",
+    "message": "Browser launched update helper and created executable file.",
+    "severity": "high",
+    "containment_recommendation": "Isolate impacted asset and block the matched indicator where possible."
+  },
+  {
+    "event_id": "ENDPOINT-001",
+    "event_type": "endpoint",
+    "ioc_id": "IOC-HASH-001",
+    "ioc_type": "hash",
+    "ioc_value": "44d88612fea8a8f36de82e1278abb02f",
+    "source": "Malware sample",
+    "asset": "workstation-14",
+    "message": "Browser launched update helper and created executable file.",
+    "severity": "high",
+    "containment_recommendation": "Isolate impacted asset and block the matched indicator where possible."
+  },
+  {
+    "event_id": "NET-001",
+    "event_type": "network",
+    "ioc_id": "IOC-IP-001",
+    "ioc_type": "ip",
+    "ioc_value": "198.51.100.24",
+    "source": "Threat feed",
+    "asset": "proxy-01",
+    "message": "Outbound connection to suspicious host from DMZ segment.",
+    "severity": "high",
+    "containment_recommendation": "Validate the source IP, block if malicious, and review inbound and outbound traffic."
+  }
+]

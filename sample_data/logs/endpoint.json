@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ENDPOINT-001",
+    "event_type": "endpoint",
+    "asset": "workstation-14",
+    "domain": "malicious-update.example",
+    "file_hash": "44d88612fea8a8f36de82e1278abb02f",
+    "message": "Browser launched update helper and created executable file."
+  }
+]
+

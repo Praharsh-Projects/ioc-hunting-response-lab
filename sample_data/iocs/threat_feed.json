@@ -1,0 +1,27 @@
+[
+  {
+    "id": "IOC-IP-001",
+    "type": "ip",
+    "value": "198.51.100.24",
+    "source": "Threat feed"
+  },
+  {
+    "id": "IOC-DOM-001",
+    "type": "domain",
+    "value": "malicious-update.example",
+    "source": "Open-source intel"
+  },
+  {
+    "id": "IOC-USER-001",
+    "type": "username",
+    "value": "svc-backup",
+    "source": "Internal watchlist"
+  },
+  {
+    "id": "IOC-HASH-001",
+    "type": "hash",
+    "value": "44d88612fea8a8f36de82e1278abb02f",
+    "source": "Malware sample"
+  }
+]
+

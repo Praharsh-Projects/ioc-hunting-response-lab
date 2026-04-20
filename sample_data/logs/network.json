@@ -1,0 +1,11 @@
+[
+  {
+    "id": "NET-001",
+    "event_type": "network",
+    "asset": "proxy-01",
+    "src_ip": "198.51.100.24",
+    "dest_ip": "10.10.5.12",
+    "message": "Outbound connection to suspicious host from DMZ segment."
+  }
+]
+
